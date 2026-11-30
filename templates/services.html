@@ -7,7 +7,7 @@
 {# Big heading = "Our Services" (page name). The long line is now the subtitle. #}
 {{ page_banner('gabriel-santos-DgLksCjEfB0-unsplash.jpg', 'Our Services', pos='center 6%',
                subtitle='UAE Establishment and Corporate Services.',
-               secondary_label='Explore Complete Establishment', secondary_href='#complete-establishment') }}
+               secondary_label='Explore Complete Establishment', secondary_href='#complete-establishment', extra_class='page-banner--deep') }}
 
 <!-- One Business. Connected Decisions.  (centred; body text justified) -->
 <section class="statement-strip">
@@ -44,7 +44,7 @@
         </div>
         <div class="svc-grid">
             <article class="svc-card">
-                <img class="svc-card__icon" src="{{ url_for('image_asset', filename='icons/' ~ service_icons['uae_company_formation']) }}" alt=""><span class="svc-card__num">01</span>
+                <img class="svc-card__icon" src="{{ url_for('image_asset', filename='icons/' ~ service_icons['uae_company_formation']) }}" alt="">
                 <h3>UAE Company Formation</h3>
                 <p>Implementation of an agreed mainland or free-zone route, including activity and legal-form confirmation, document preparation, application coordination and licensing.</p>
                 <ul class="svc-card__includes">
@@ -55,7 +55,7 @@
                 <a href="{{ url_for('uae_company_formation') }}" class="btn-outline">Learn More</a>
             </article>
             <article class="svc-card">
-                <img class="svc-card__icon" src="{{ url_for('image_asset', filename='icons/' ~ service_icons['business_bank_account_support']) }}" alt=""><span class="svc-card__num">02</span>
+                <img class="svc-card__icon" src="{{ url_for('image_asset', filename='icons/' ~ service_icons['business_bank_account_support']) }}" alt="">
                 <h3>Business Bank Account Application Support</h3>
                 <p>Assessment of potential bank fit, preparation of the business profile and KYC pack, submission or introduction support where appropriate, and assistance during the bank's review.</p>
                 <ul class="svc-card__includes">
@@ -66,7 +66,7 @@
                 <a href="{{ url_for('business_bank_account_support') }}" class="btn-outline">Learn More</a>
             </article>
             <article class="svc-card">
-                <img class="svc-card__icon" src="{{ url_for('image_asset', filename='icons/' ~ service_icons['residence_visa_support']) }}" alt=""><span class="svc-card__num">03</span>
+                <img class="svc-card__icon" src="{{ url_for('image_asset', filename='icons/' ~ service_icons['residence_visa_support']) }}" alt="">
                 <h3>Residence &amp; Visa Application Support</h3>
                 <p>Preliminary eligibility review and application or renewal coordination for eligible investors, employees and dependants, planned around the company's establishment and operating requirements.</p>
                 <ul class="svc-card__includes">
@@ -77,7 +77,7 @@
                 <a href="{{ url_for('residence_visa_support') }}" class="btn-outline">Learn More</a>
             </article>
             <article class="svc-card">
-                <img class="svc-card__icon" src="{{ url_for('image_asset', filename='icons/' ~ service_icons['accounting_management_reporting']) }}" alt=""><span class="svc-card__num">04</span>
+                <img class="svc-card__icon" src="{{ url_for('image_asset', filename='icons/' ~ service_icons['accounting_management_reporting']) }}" alt="">
                 <h3>Accounting, Bookkeeping &amp; Management Reporting</h3>
                 <p>Accounting set-up, bookkeeping, reconciliations, management reporting and year-end preparation aligned with the way the company operates.</p>
                 <ul class="svc-card__includes">
@@ -88,7 +88,7 @@
                 <a href="{{ url_for('accounting_management_reporting') }}" class="btn-outline">Learn More</a>
             </article>
             <article class="svc-card">
-                <img class="svc-card__icon" src="{{ url_for('image_asset', filename='icons/' ~ service_icons['corporate_tax_vat_coordination']) }}" alt=""><span class="svc-card__num">05</span>
+                <img class="svc-card__icon" src="{{ url_for('image_asset', filename='icons/' ~ service_icons['corporate_tax_vat_coordination']) }}" alt="">
                 <h3>Corporate Tax &amp; VAT Coordination</h3>
                 <p>Accounting readiness, information preparation and coordination with appropriately registered or licensed tax professionals for assessment, registration, returns and formal advice.</p>
                 <ul class="svc-card__includes">
@@ -99,7 +99,7 @@
                 <a href="{{ url_for('corporate_tax_vat_coordination') }}" class="btn-outline">Learn More</a>
             </article>
             <article class="svc-card">
-                <img class="svc-card__icon" src="{{ url_for('image_asset', filename='icons/' ~ service_icons['corporate_administration_governance']) }}" alt=""><span class="svc-card__num">06</span>
+                <img class="svc-card__icon" src="{{ url_for('image_asset', filename='icons/' ~ service_icons['corporate_administration_governance']) }}" alt="">
                 <h3>Corporate Administration &amp; Governance</h3>
                 <p>Licence renewals, company amendments, corporate records, governance actions and continuing corporate-requirement coordination after incorporation.</p>
                 <ul class="svc-card__includes">

@@ -37,7 +37,7 @@
         <div class="hero-bg-slide slide-3"></div>
     </div>
     <div class="page-banner__inner">
-        <p class="eyebrow-light">UAE COMPANY FORMATION &amp; CORPORATE SERVICES</p>
+        <p class="eyebrow-light">STRATOS CONSULTING</p>
         <h1>Establish Your Business in the UAE with Confidence.</h1>
         <p class="banner-lead">Stratos Consulting helps private founders, international investment groups and established businesses structure and operate companies in the UAE.</p>
         <p class="banner-lead">From mainland and free-zone company formation to banking, residency, accounting and ongoing corporate support, we bring every part of your UAE establishment together.</p>
@@ -75,7 +75,7 @@
 <!-- 3. STRUCTURE BEFORE FORMATION  (photo LEFT, text RIGHT; black-and-white photo) -->
 <section class="band band--white">
     <div class="split">
-        <div class="split__photo split__photo--bw split__photo--frame" style="background-image: url('{{ url_for('image_asset', filename='p3.jfif') }}');" role="img" aria-label="UAE corporate structuring"></div>
+        <div class="split__photo split__photo--bw split__photo--frame" style="background-image: url('{{ url_for('image_asset', filename='photo-1659493560381-0c74ace5ddd5.jpg') }}'); background-position: 62% center;" role="img" aria-label="UAE corporate structuring"></div>
         <div class="split__text">
             <p class="eyebrow">STRUCTURE BEFORE FORMATION</p>
             <h2>Choosing the Right Structure for Your UAE Business</h2>
@@ -299,7 +299,7 @@
             </article>
         </div>
         <div class="actions actions--mt">
-            <a href="#about" class="btn-banner">About Stratos</a>
+            <a href="#about" class="btn-banner">About Us</a>
         </div>
     </div>
 </section>
@@ -308,7 +308,7 @@
      model and values - the content that was genuinely additional, not already covered above) -->
 <section class="mission-split-section" id="about">
     <div class="mission-statement">
-        <p class="eyebrow">ABOUT STRATOS</p>
+        <p class="eyebrow">ABOUT US</p>
         <h2>We Start with the Operating Model.</h2>
         <p style="color: var(--navy-light); margin-top: 16px;">A UAE company should be designed around what the business needs to do. That means understanding what it will sell, where it will trade, who will own it, how money will move, which people need to reside in the UAE and how the company fits within any wider group. Only then does it make sense to compare mainland and free-zone routes. Our role is to turn those commercial facts into a practical establishment plan. For structuring engagements, this includes a written comparison of the appropriate routes and a reasoned recommendation before implementation begins.</p>
     </div>
@@ -377,6 +377,9 @@
     </div>
 </section>
 
+{# 30 Nov (Cali): section 12, the three "Explore route" image cards, removed as repetitive of the Services showcase above.
+   Kept here switched off in case it is wanted back. #}
+{% if false %}
 <!-- 12. SPECIALIST SERVICE IMAGE CARDS (kept - "breaks up the boring white/grey boxes") -->
 <section class="luxury-features-section">
     <div class="luxury-services-grid">
@@ -423,6 +426,8 @@
         </div>
     </div>
 </section>
+
+{% endif %}
 
 <!-- 13. HOME FAQ: title + button on the left (sticky), questions on the right -->
 <section class="band band--tint">

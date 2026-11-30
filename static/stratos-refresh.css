@@ -3646,3 +3646,154 @@ html body main .band__inner > ul.checklist {
     html body main .band__inner > ul.checklist { max-width: 420px !important; }
 }
 html body main .band__inner > p.callout:not(#_) { text-align: center !important; text-align-last: center !important; text-wrap: balance; }
+
+
+/* =====================================================================
+   30 NOV - CALI'S MARKED-UP SCREENSHOTS (Folder 2)
+   ===================================================================== */
+
+/* ---- Body copy: darker everywhere on light backgrounds (was a soft grey-blue #46506d). Brand ink reads as black
+        but keeps the navy undertone of the headings. Dark bands keep their white text. ---- */
+:root { --ink-soft: #0b1228; }
+html body main .contact-info-block p,
+html body main .contact-hero__lead,
+html body main .general-inquiry-panel > p,
+html body main .legal-section-wrapper :is(p, li),
+html body main .legal-content-container :is(p, li),
+html body main .faq-list :is(.faq-answer, .faq-answer p, details > p) { color: #0b1228 !important; }
+
+/* ---- Same gap between every eyebrow ("HOW WE DELIVER") and its heading, in every section ---- */
+html body main p:is(.eyebrow, .eyebrow-light):not(#_) { margin-bottom: 14px !important; }
+html body main p:is(.eyebrow, .eyebrow-light) + :is(h1, h2) { margin-top: 0 !important; }
+html body main .page-banner p.eyebrow-light:not(#_) { margin-bottom: 18px !important; }
+
+/* ---- Header: a little taller so the logo can breathe; Submit an Enquiry in the same weight as the other buttons ---- */
+@media (min-width: 1025px) {
+    html body header:not(#_) { min-height: 76px; padding-top: 0 !important; padding-bottom: 0 !important; }
+    html body:not(#_) { padding-top: 76px !important; }
+    html body header img.brand-logo { height: 38px !important; }
+}
+html body header .nav-right-cta a.btn-signin:not(#_) { font-weight: 600 !important; font-size: 12px !important; letter-spacing: .06em !important; }
+
+/* ---- Banners fill the visible screen exactly (header, sub-nav / back bar and the 3px strip are measured by base.html) ---- */
+@media (min-width: 769px) {
+    html body main section.page-banner:not(#_),
+    html body main section.page-banner.page-banner--home:not(#_) {
+        height: calc(100vh - var(--banner-top, 79px)) !important;
+        height: calc(100svh - var(--banner-top, 79px)) !important;
+    }
+}
+/* Services hero: darker photo so it sits with the other page banners */
+html body .page-banner--deep .page-banner__bg { filter: brightness(.62) saturate(.85); }
+
+/* ---- Home: "Complexity into Clarity" has no divider line, so give the heading more room above its line ---- */
+html body main .clarity-banner h2:not(#_) { margin-bottom: 26px !important; }
+
+/* ---- Home: How We Work card paragraphs centred like their headings ---- */
+html body main #how-it-works .info-card p:not(#_) { text-align: center !important; text-align-last: center !important; }
+
+/* ---- Home: services showcase - icon/title at the top, Learn More pinned to the same spot in every panel ---- */
+@media (min-width: 901px) {
+    html body main .svc-showcase .svc-panel__text:not(#_) { justify-content: flex-start !important; }
+    html body main .svc-showcase .svc-panel__text .btn-banner { margin-top: auto !important; }
+    html body main .svc-showcase .svc-panel__text p { margin-bottom: 28px; }
+}
+
+/* ---- Home: Recommendation band - photo + navy now run edge to edge; the text keeps the page's usual edges ---- */
+html body main section.dark-band.image-band:not(#_) { max-width: none !important; width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; }
+
+/* ---- Home: Who We Work With rows - hover only tints the row, nothing moves ---- */
+html body main .client-row:not(#_), html body main .client-row:hover:not(#_) { padding-left: 14px !important; padding-right: 14px !important; transition: background .3s ease !important; }
+html body .why-directory-list .why-row:hover:not(#_) { padding: inherit !important; }
+
+/* ---- FAQ questions: same size as other body-level text (they were 20px) ---- */
+html body main .faq-list summary:not(#_) { font-size: 16.5px !important; line-height: 1.45 !important; }
+@media (max-width: 680px) { html body main .faq-list summary:not(#_) { font-size: 15.5px !important; } }
+
+/* ---- Home: map section fits on one screen; offices line in Raleway ---- */
+@media (min-width: 769px) {
+    html body main section.reach:not(#_) { padding-top: 56px !important; padding-bottom: 56px !important; }
+    html body main .reach__map:not(#_) {
+        width: min(100%, 1100px, calc((100svh - var(--hdr-h, 76px) - 440px) * 2.009)) !important;
+        min-width: 560px;
+        margin-left: auto !important; margin-right: auto !important;
+    }
+    html body main .reach__map img { width: 100% !important; height: auto !important; }
+}
+html body main .reach__offices:not(#_) { font-family: var(--font-body, 'Raleway', sans-serif) !important; font-size: 16px !important; letter-spacing: .01em; }
+
+/* ---- Services page cards: no numbers; the icon takes the number's place, centred ---- */
+html body main .svc-card .svc-card__num { display: none !important; }
+html body main .svc-card .svc-card__icon:not(#_) { position: static !important; display: block; width: 56px; height: 56px; margin: 4px auto 18px; opacity: 1; }
+html body main .svc-card__includes li:not(#_) { font-size: 14.5px !important; line-height: 1.55 !important; color: #0b1228 !important; }
+
+/* ---- Legal pages: subtitle bigger to match other banners ---- */
+html body main .page-hero .lead:not(#_) { font-size: 17px !important; line-height: 1.6 !important; max-width: 640px; }
+.hero-cookie { background-image: linear-gradient(rgba(7, 14, 40, 0.62), rgba(7, 14, 40, 0.62)), url('/images/b1.jfif'); background-size: cover; background-position: center 60%; }
+
+/* ---- Contact page ---- */
+html body main .contact-hero:not(#_) { text-align: center !important; }
+html body main .contact-hero :is(h1, p):not(#_) { text-align: center !important; text-align-last: center !important; margin-left: auto !important; margin-right: auto !important; }
+html body main .contact-hero .contact-hero__lead:not(#_) { max-width: 680px !important; }
+/* service chips: the pill itself is the selector, so drop the little checkbox square */
+html body .contact-form-grid .checkbox-group label::before { display: none !important; }
+/* dropdown arrows sit inside the box with the same breathing room as the text on the left */
+html body .contact-form-grid select:not(#_) {
+    -webkit-appearance: none; appearance: none; padding-right: 44px !important;
+    background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23070e28' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center / 14px !important;
+}
+/* Submit button in the same size as the site's other buttons (e.g. Learn More) */
+html body .contact-form-grid .form-submit:not(#_) {
+    width: auto !important; height: 40px !important; padding: 0 28px !important;
+    font-size: 12px !important; font-weight: 700 !important; letter-spacing: .06em !important;
+}
+html body .contact-form-grid .form-group:has(> .form-submit) { display: flex; flex-direction: row !important; justify-content: center; align-items: center; }
+html body .contact-form-grid .form-submit:not(#_) { align-self: center !important; flex: 0 0 auto !important; }
+
+
+/* =====================================================================
+   30 NOV - A LITTLE MORE PRESENCE (Greg: "attention grabbing", without big changes)
+   All of it is motion/emphasis only; nothing moves position. Switched off for visitors who ask their device for
+   reduced motion.
+   ===================================================================== */
+@media (prefers-reduced-motion: no-preference) {
+    /* 1. Banner words rise in one after another once the loading screen lifts */
+    html body main .page-banner__inner > * { animation: heroRise .85s cubic-bezier(.2,.7,.2,1) both; }
+    html body main .page-banner__inner > :nth-child(1) { animation-delay: .55s; }
+    html body main .page-banner__inner > :nth-child(2) { animation-delay: .68s; }
+    html body main .page-banner__inner > :nth-child(3) { animation-delay: .82s; }
+    html body main .page-banner__inner > :nth-child(4) { animation-delay: .94s; }
+    html body main .page-banner__inner > :nth-child(5) { animation-delay: 1.06s; }
+
+    /* 2. Section divider lines draw themselves in as each heading scrolls into view */
+    html.js-motion body main .band__head.reveal:not(.is-in) h2::after { transform: scaleX(0); }
+    html.js-motion body main .band__head.reveal.is-in h2::after { transform: scaleX(1); transition: transform .9s cubic-bezier(.2,.7,.2,1) .3s; }
+
+    /* 3. Main call-to-action buttons: a soft light sweep on hover, and once on its own on the home banner */
+    html body :is(.btn-banner:not(.btn-banner-transparent), .nav-right-cta .btn-signin, .contact-form-grid .form-submit) { position: relative; overflow: hidden; isolation: isolate; }
+    html body :is(.btn-banner:not(.btn-banner-transparent), .nav-right-cta .btn-signin, .contact-form-grid .form-submit)::after {
+        content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 45%; z-index: -1; pointer-events: none;
+        background: linear-gradient(100deg, transparent, rgba(147,168,207,.45), transparent);
+        transform: skewX(-18deg); opacity: 0;
+    }
+    html body :is(.btn-banner:not(.btn-banner-transparent), .nav-right-cta .btn-signin, .contact-form-grid .form-submit):is(:hover, :focus-visible)::after { animation: ctaSweep .8s ease; }
+    html body main .page-banner--home .banner-actions .btn-banner:not(.btn-banner-transparent)::after { animation: ctaSweep 1s ease 2.1s; }
+
+    /* 4. WhatsApp button: a gentle ring every few seconds, and a one-off "Chat with us" hint (added by base.html) */
+    html body .whatsapp-float::before {
+        content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid #25d366;
+        animation: waRing 3.6s ease-out 3s infinite; pointer-events: none;
+    }
+}
+html body .whatsapp-float::after {
+    content: "Chat with us"; position: absolute; right: calc(100% + 12px); top: 50%; transform: translate(8px, -50%);
+    white-space: nowrap; padding: 8px 14px; border-radius: 999px; background: #fff; color: #070e28;
+    font-size: 13px; font-weight: 600; box-shadow: 0 8px 22px rgba(7,14,40,.22); opacity: 0; pointer-events: none;
+    transition: opacity .35s ease, transform .35s ease;
+}
+html body .whatsapp-float:is(:hover, :focus-visible, .wa-hint)::after { opacity: 1; transform: translate(0, -50%); }
+@media (max-width: 600px) { html body .whatsapp-float::after { font-size: 12px; padding: 7px 12px; } }
+
+@keyframes heroRise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes ctaSweep { 0% { left: -60%; opacity: 1; } 100% { left: 120%; opacity: 1; } }
+@keyframes waRing { 0% { transform: scale(1); opacity: .7; } 70%, 100% { transform: scale(1.6); opacity: 0; } }

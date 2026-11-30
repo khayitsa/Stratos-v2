@@ -11,7 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="{{ url_for('logo') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=20261118a">
-    <link rel="stylesheet" href="{{ url_for('static', filename='stratos-refresh.css') }}?v=20261126c">
+    <link rel="stylesheet" href="{{ url_for('static', filename='stratos-refresh.css') }}?v=20261130a">
 </head>
 <body>
 <!-- LOADING SCREEN -->
@@ -119,6 +119,31 @@
     </a>
 
     <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script>
+    /* Measure where the first banner starts (below the fixed header + any sticky sub-nav / back bar) so banners can
+       fill exactly the rest of the screen. Also exposes the header height for other sticky bits. */
+    (function () {
+        var root = document.documentElement;
+        function sync() {
+            var h = document.querySelector('header'), b = document.querySelector('main .page-banner');
+            if (h) root.style.setProperty('--hdr-h', h.getBoundingClientRect().bottom + 'px');
+            if (b) root.style.setProperty('--banner-top', (b.getBoundingClientRect().top + window.scrollY) + 'px');
+        }
+        sync(); window.addEventListener('load', sync); window.addEventListener('resize', sync);
+    })();
+    </script>
+    <script>
+    /* One-off "Chat with us" hint next to the WhatsApp button: shows 7s after arriving, once per visit, for 5s */
+    (function () {
+        var wa = document.querySelector('.whatsapp-float'); if (!wa) return;
+        try { if (sessionStorage.getItem('waHint')) return; } catch (e) {}
+        setTimeout(function () {
+            wa.classList.add('wa-hint');
+            try { sessionStorage.setItem('waHint', '1'); } catch (e) {}
+            setTimeout(function () { wa.classList.remove('wa-hint'); }, 5000);
+        }, 7000);
+    })();
+    </script>
     <script>
     /* Services submenu toggle for the mobile drawer (on desktop the menu opens on hover / focus via CSS) */
     (function () {
