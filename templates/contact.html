@@ -105,13 +105,13 @@
     <div>
         <p class="eyebrow">START A CONVERSATION</p>
         <h1>Tell Us What the Business Needs to Accomplish in the UAE.</h1>
-        <p class="lead contact-lead">Our short enquiry form asks about the proposed activities, ownership, timing, required visas, banking needs and continuing support. We will review the information and, where we believe Stratos can add value, invite you to a consultation.</p>
+        <p class="lead contact-lead">Our short enquiry form asks for your name, how you would like us to contact you and a brief description of your requirements. We will review the information and, where we believe Stratos can add value, invite you to a consultation.</p>
         <div class="contact-details">
             <p><strong>Email</strong><br>{{ company.email }}</p>
             <p><strong>Location</strong><br>Dubai, United Arab Emirates</p>
         </div>
     </div>
-    <form class="contact-form" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+    <form class="contact-form" action="{{ company.enquiry_form_action }}" method="POST">
         <input type="hidden" name="_subject" value="New Contact Form Submission - STRATOS">
 
         <label for="name">Your name</label>
