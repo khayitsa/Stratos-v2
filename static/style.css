@@ -265,7 +265,7 @@ nav a:hover {
     width: 100%;
     margin: 0;
     opacity: 0;
-    text-align: justify;
+    text-align: left;
     hyphens: auto;
     animation: textFade 15s infinite ease-in-out both;
 }
@@ -514,7 +514,7 @@ nav a:hover {
 .section-header p {
     color: var(--navy-light);
     font-size: 14px;
-    text-align: justify;
+    text-align: left;
 }
 
 .cards-grid,
@@ -3480,7 +3480,7 @@ header {
 }
 /* Justify all paragraphs globally */
 p {
-    text-align: justify;
+    text-align: left;
 }
 
 /* Re-center specific short-text paragraphs like section headers and eyebrows to maintain layout integrity */
@@ -3500,7 +3500,7 @@ p {
 /* Justify paragraphs in the About sections */
 .about-content p,
 .about-prose-body p {
-    text-align: justify !important;
+    text-align: left !important;
 }
 /* Update Footer Tagline Width */
 .footer-tagline {
@@ -4005,8 +4005,8 @@ details p,
 }
 
 .dark-band.image-band .banner-text-content p {
-    text-align: justify !important; /* Justifies paragraph text */
-    text-justify: inter-word !important;
+    text-align: left !important; /* Justifies paragraph text */
+
 }
 
 /* Mobile Fallback */
@@ -4371,8 +4371,8 @@ p.lead {
 /* Justified Paragraph Styling */
 .dark-band.vision-band .band-copy,
 .dark-band.vision-band p {
-    text-align: justify !important; /* Justifies paragraph text */
-    text-justify: inter-word !important;
+    text-align: left !important; /* Justifies paragraph text */
+
     color: rgba(255, 255, 255, 0.9) !important;
     margin-bottom: 24px !important;
     max-width: 100% !important;
@@ -5442,8 +5442,8 @@ body {
 /* Unify About Section Paragraph Text Justification & Color */
 .about-content p,
 .about-split-section p {
-    text-align: justify !important;
-    text-justify: inter-word !important;
+    text-align: left !important;
+
     color: var(--navy-dark) !important; /* Matches solid navy/black of the callout text */
     opacity: 1 !important;              /* Removes faded transparency */
     font-size: 16px !important;
@@ -5523,7 +5523,7 @@ body {
     line-height: 1.6 !important;
     color: var(--text-dark) !important;
     margin: 0 !important;
-    text-align: justify !important;
+    text-align: left !important;
 }
 
 /* Tablet & Mobile Layout Adaptations */
@@ -5920,7 +5920,7 @@ footer.site-footer {
     line-height: 1.65 !important;
     color: var(--navy-light) !important;
     margin-bottom: 16px !important;
-    text-align: justify;
+    text-align: left;
 }
 
 .before-enquire-content .disclaimer-note {
@@ -6089,8 +6089,8 @@ footer.site-footer {
 }
 
 .dark-band.image-band .banner-text-content p {
-    text-align: justify !important;
-    text-justify: inter-word !important;
+    text-align: left !important;
+
 }
 
 /* Responsive Fallback for Mobile Viewports */
@@ -6753,13 +6753,13 @@ nav a {
 }
 /* Justify text inside the fit-card list */
 .fit-card .fit-list li {
-    text-align: justify !important;
-    text-justify: inter-word !important;
+    text-align: left !important;
+
 }
 /* Justify footer brand description text */
 .footer-brand-text {
-    text-align: justify !important;
-    text-justify: inter-word !important;
+    text-align: left !important;
+
 }
 /* Align footer logo flush left with description text */
 .footer-brand-col {
@@ -6792,43 +6792,43 @@ nav a {
     .hero-banner-content p,
     .hero-banner .text-slide,
     .hero-banner p.lead-light {
-        text-align: justify !important;
-        text-justify: inter-word !important;
+        text-align: left !important;
+
     }
 }
 /* Justify Proof Strip paragraph text on mobile viewports */
 @media (max-width: 768px) {
     .proof-item p,
     .proof-strip-grid .proof-item p {
-        text-align: justify !important;
-        text-justify: inter-word !important;
+        text-align: left !important;
+
     }
 }
 /* Justify 'Who We Work With' lead paragraph on mobile viewports */
 @media (max-width: 768px) {
     .who-we-work-with-section p.lead {
-        text-align: justify !important;
-        text-justify: inter-word !important;
+        text-align: left !important;
+
     }
 }/* Justify 'Who We Work With' lead paragraph on mobile viewports */
 @media (max-width: 768px) {
     .who-we-work-with-section p.lead {
-        text-align: justify !important;
-        text-justify: inter-word !important;
+        text-align: left !important;
+
     }
 }
 /* Justify 'Complete UAE Establishment' lead paragraphs on mobile viewports */
 @media (max-width: 768px) {
     .uae-establishment-section .section-header p.lead {
-        text-align: justify !important;
-        text-justify: inter-word !important;
+        text-align: left !important;
+
     }
 }
 /* Justify 'Our Services' section subhead/description on mobile viewports */
 @media (max-width: 768px) {
     .services-section .section-header p {
-        text-align: justify !important;
-        text-justify: inter-word !important;
+        text-align: left !important;
+
     }
 }
 /* =========================================
@@ -6897,8 +6897,8 @@ h3,
     line-height: 1.65 !important;
     color: var(--navy-light) !important;
     margin-bottom: 20px !important;
-    text-align: justify !important;
-    text-justify: inter-word !important;
+    text-align: left !important;
+
 }
 
 .legal-content-container ul,

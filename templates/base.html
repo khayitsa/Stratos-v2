@@ -10,8 +10,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="{{ url_for('logo') }}">
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=20261118a">
-    <link rel="stylesheet" href="{{ url_for('static', filename='stratos-refresh.css') }}?v=20261223c">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=20261223d">
+    <link rel="stylesheet" href="{{ url_for('static', filename='stratos-refresh.css') }}?v=20261223d">
 </head>
 {% set ep = request.endpoint or '' %}
 {% set service_eps = ['services','complete_uae_establishment','uae_company_formation','accounting_management_reporting','business_bank_account_support','residence_visa_support','corporate_administration_governance','corporate_tax_vat_coordination'] %}
@@ -157,6 +157,5 @@
     })();
     </script>
     <script src="{{ url_for('static', filename='stratos-motion.js') }}?v=20260925" defer></script>
-    <script src="{{ url_for('static', filename='stratos-justify.js') }}?v=20261118a" defer></script>
 </body>
 </html>

@@ -344,7 +344,7 @@ body main .prose p {
     font-size: 15px !important;
     line-height: 1.8 !important;
     color: var(--fg-soft) !important;
-    text-align: justify !important;
+    text-align: left !important;
     text-align-last: left;
     margin: 0 0 16px !important;
 }
@@ -387,7 +387,7 @@ body main .callout {
     font-size: 15px !important;
     line-height: 1.75;
     color: rgba(255,255,255,.88) !important;
-    text-align: justify;
+    text-align: center;
     text-align-last: center;
 }
 
@@ -724,7 +724,7 @@ body .why-row {
     gap: 32px !important;
 }
 body .why-icon { justify-self: center; }
-body .why-desc { text-align: justify; text-align-last: left; }
+body .why-desc { text-align: left; text-align-last: left; }
 body .values-bento-section .section-header { text-align: center !important; }
 body .mission-statement .eyebrow { text-align: left; }
 
@@ -746,7 +746,7 @@ body main .fit-layout__text p {
     font-size: 15px !important;
     line-height: 1.8 !important;
     color: var(--ink-soft) !important;
-    text-align: justify !important;
+    text-align: left !important;
     text-align-last: left;
     margin: 0 0 14px !important;
 }
@@ -846,13 +846,13 @@ body main .fit-panel h3 {
     font-size: 15px !important;          /* one size for every answer */
     line-height: 1.75 !important;
     color: var(--ink-soft) !important;
-    text-align: justify !important;
+    text-align: left !important;
     text-align-last: left;
 }
 .faq-list .faq-answer ul,
 .faq-list .faq-answer ol { margin: 10px 0 0; padding-left: 22px; }
 .faq-list .faq-answer li { font-size: 15px !important; line-height: 1.75; color: var(--ink-soft); margin-bottom: 8px; text-align: left; }
-.faq-list .faq-answer p { font-size: 15px !important; line-height: 1.75 !important; color: var(--ink-soft) !important; margin: 0 0 12px !important; text-align: justify !important; text-align-last: left; }
+.faq-list .faq-answer p { font-size: 15px !important; line-height: 1.75 !important; color: var(--ink-soft) !important; margin: 0 0 12px !important; text-align: left !important; text-align-last: left; }
 .faq-list .faq-answer strong { color: var(--ink); }
 .faq-list .milestone-badge {
     display: inline-block;
@@ -874,7 +874,7 @@ body main .fit-panel h3 {
     font-size: 15px !important;
     line-height: 1.8 !important;
     color: var(--ink-soft) !important;
-    text-align: justify !important;
+    text-align: center !important;
     text-align-last: center;
 }
 
@@ -934,7 +934,7 @@ body main .cta-band p {
     color: rgba(255,255,255,.88) !important;
     margin: 0 0 26px !important;
     max-width: 520px;
-    text-align: justify !important;
+    text-align: left !important;
     text-align-last: left;
 }
 .cta-band .btn-banner { align-self: flex-start; }
@@ -1228,7 +1228,7 @@ body main .cta-band p {
     font-size: 16px !important;
     line-height: 1.85 !important;
     color: var(--ink-soft) !important;
-    text-align: justify !important;
+    text-align: left !important;
     text-align-last: left;
     margin: 0 0 18px !important;
 }
@@ -1371,7 +1371,7 @@ main > section, main > div > section { margin-top: 0; margin-bottom: 0; }
 main img { vertical-align: top; }
 
 /* Recommendation image band: keep the look; just make sure heading + copy stay centred-safe */
-body .dark-band.image-band .banner-text-content p { text-align: justify; text-align-last: left; }
+body .dark-band.image-band .banner-text-content p { text-align: left; text-align-last: left; }
 
 /* ---------------------------------------------------------------------
    14. SPECIFICITY FIXES
@@ -1486,7 +1486,7 @@ html body main .reach .reach__offices { text-align: center !important; text-alig
 
 html body main section.statement-strip h2,
 html body main section.statement-strip p { text-align: center !important; }
-html body main section.statement-strip p { text-align: justify !important; text-align-last: center !important; }
+html body main section.statement-strip p { text-align: center !important; text-align-last: center !important; }
 
 /* FAQ answers run the full width of the box (rows used to look like they "ended" early) */
 html body .faq-list details > p,
@@ -1695,7 +1695,6 @@ html body main .luxury-features-section .luxury-card-body p {
     margin: 0 auto 22px !important;
     text-align: center !important;
     text-align-last: center !important;
-    text-justify: auto !important;
     word-spacing: normal !important;
     letter-spacing: normal !important;
     line-height: 1.7 !important;
@@ -1716,7 +1715,7 @@ html body main .luxury-features-section .luxury-read-more {
    now centred instead of hanging left (short paragraphs used to look left-aligned).
    Split layouts (photo beside text) keep their left-aligned last line.
    ------------------------------------------------------------------- */
-html body main .band .prose p { text-align: justify !important; text-align-last: center !important; }
+html body main .band .prose p { text-align: center !important; text-align-last: center !important; }
 html body main .band .split__text .prose p { text-align-last: left !important; }
 html body main .band .prose p { text-wrap: pretty; }
 
@@ -2390,7 +2389,7 @@ html body main section.proof-strip-section .proof-item strong { font-size: clamp
 .svc-panel__text { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 44px 40px 44px 44px; }
 .svc-panel__num { font-family: var(--font-heading); font-size: 64px; line-height: 1; color: rgba(157,180,220,.35); margin-bottom: 6px; }
 html body main .svc-panel h3 { font-family: var(--font-heading); font-size: clamp(24px, 2.2vw, 32px) !important; font-weight: 400; line-height: 1.2; color: #fff !important; margin: 0 0 16px; text-align: left !important; }
-html body main .svc-panel p { font-size: 15px !important; line-height: 1.8 !important; color: rgba(255,255,255,.86) !important; margin: 0 0 26px !important; text-align: justify !important; text-align-last: left !important; }
+html body main .svc-panel p { font-size: 15px !important; line-height: 1.8 !important; color: rgba(255,255,255,.86) !important; margin: 0 0 26px !important; text-align: left !important; text-align-last: left !important; }
 .svc-panel__photo {
     background-size: cover; background-position: center;
     -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 45%);
@@ -2536,7 +2535,7 @@ html body main .statement-strip .intro-split__rest {
     line-height: 1.85 !important;
     color: rgba(255,255,255,.86) !important;
     margin: 0 !important;
-    text-align: justify !important;
+    text-align: left !important;
     text-align-last: left !important;
     max-width: none !important;
 }
@@ -2614,7 +2613,7 @@ html body main .statement-strip .intro-split__rest { font-size: 16.5px !importan
 .client-row:last-child { border-bottom: 1px solid rgba(21,38,90,.18); }
 .client-row__num { font-family: var(--font-heading); font-size: 34px; line-height: 1; color: var(--blue); opacity: .75; }
 html body main .client-row h3 { font-family: var(--font-heading); font-size: 21px !important; font-weight: 400; line-height: 1.3; color: var(--ink) !important; margin: 0 0 10px; text-align: left !important; }
-html body main .client-row p { font-size: 15px !important; line-height: 1.75 !important; color: var(--ink-soft) !important; margin: 0 !important; text-align: justify !important; text-align-last: left !important; }
+html body main .client-row p { font-size: 15px !important; line-height: 1.75 !important; color: var(--ink-soft) !important; margin: 0 !important; text-align: left !important; text-align-last: left !important; }
 .client-row { transition: background .3s ease, padding-left .3s ease; }
 .client-row:hover { background: linear-gradient(90deg, rgba(147,168,207,.16), transparent); padding-left: 14px; }
 @media (max-width: 900px) {
@@ -2635,7 +2634,7 @@ html body main .client-row p { font-size: 15px !important; line-height: 1.75 !im
 .client-row:hover { background: linear-gradient(90deg, rgba(147,168,207,.16), transparent); padding-left: 14px; }
 .client-row__num { font-family: var(--font-heading); font-size: 34px; line-height: 1; color: var(--blue); opacity: .75; }
 html body main .client-row h3 { font-family: var(--font-heading); font-size: 21px !important; font-weight: 400; line-height: 1.3; color: var(--ink) !important; margin: 0 0 10px; text-align: left !important; }
-html body main .client-row p { font-size: 15px !important; line-height: 1.75 !important; color: var(--ink-soft) !important; margin: 0 !important; text-align: justify !important; text-align-last: left !important; }
+html body main .client-row p { font-size: 15px !important; line-height: 1.75 !important; color: var(--ink-soft) !important; margin: 0 !important; text-align: left !important; text-align-last: left !important; }
 @media (max-width: 900px) {
     .client-feature { grid-template-columns: 1fr; }
     .client-feature__photo { min-height: 240px; box-shadow: 10px 10px 0 0 rgba(147,168,207,.35); }
@@ -2718,7 +2717,7 @@ html body .why-directory-list .why-row {
 html body .why-directory-list .why-row:hover { transform: translateY(-3px); padding: 26px 28px !important; margin: 0 !important; background: linear-gradient(180deg, #fff 0%, #e9eef8 100%); border-left-color: var(--blue-mid) !important; box-shadow: 0 16px 34px rgba(7,14,40,.12); }
 html body .why-directory-list .why-icon { grid-row: 1 / span 2; width: 44px; height: 44px; justify-self: start; align-self: start; }
 html body .why-directory-list .why-title { grid-column: 2; font-size: 20px !important; line-height: 1.3; margin: 0 !important; }
-html body .why-directory-list .why-desc { grid-column: 2; font-size: 14.5px !important; line-height: 1.7 !important; text-align: justify !important; text-align-last: left !important; }
+html body .why-directory-list .why-desc { grid-column: 2; font-size: 14.5px !important; line-height: 1.7 !important; text-align: left !important; text-align-last: left !important; }
 @media (max-width: 900px) { html body .why-directory-list { grid-template-columns: 1fr; } }
 
 /* ---- Articles: one featured article + two side cards; justified text ---- */
@@ -2730,7 +2729,7 @@ html body main .articles-bento-grid .editorial-card:not(:first-child) .editorial
 html body main .editorial-content { text-align: left !important; padding: 28px 30px; }
 html body main .editorial-content .editorial-category, html body main .editorial-content h2 { text-align: left !important; }
 html body main .articles-bento-grid .editorial-card:first-child h2 { font-size: 28px !important; }
-html body main .editorial-content p { text-align: justify !important; text-align-last: left !important; }
+html body main .editorial-content p { text-align: left !important; text-align-last: left !important; }
 html body main .editorial-action { justify-content: flex-start; }
 @media (max-width: 900px) {
     html body main .articles-bento-grid { grid-template-columns: 1fr !important; grid-template-rows: none; }
@@ -2741,7 +2740,7 @@ html body main .editorial-action { justify-content: flex-start; }
 
 /* ---- Contact: justified intro, steel eyebrow, and a visible submit button ---- */
 html body main .contact-layout p.eyebrow { color: #46608f !important; letter-spacing: .22em !important; line-height: 1.4 !important; }
-html body main .contact-layout p.contact-lead { text-align: justify !important; text-align-last: left !important; }
+html body main .contact-layout p.contact-lead { text-align: left !important; text-align-last: left !important; }
 html body .contact-form .btn-outline { background: var(--ink) !important; color: #fff !important; border: 1px solid var(--ink) !important; }
 html body .contact-form .btn-outline:hover { background: var(--blue-mid) !important; border-color: var(--blue-mid) !important; color: #fff !important; }
 html body main .editorial-content h2, html body main .editorial-content .editorial-category { text-align: left !important; text-align-last: left !important; }
@@ -2861,7 +2860,7 @@ html body main .band--tint:has(.client-feature) {
    (width:0 + min-width:100% stops the paragraph from widening the block), so both share the same left AND right edge.
    ===================================================================== */
 .cta-band__text { width: fit-content; max-width: 100%; }
-html body main .cta-band p.cta-band__copy { width: 0; min-width: 100%; max-width: none !important; text-align: justify !important; text-align-last: left !important; }
+html body main .cta-band p.cta-band__copy { width: 0; min-width: 100%; max-width: none !important; text-align: left !important; text-align-last: left !important; }
 html body main .cta-band h2 { text-wrap: wrap; }
 @media (max-width: 900px) { .cta-band__text { width: 100%; } html body main .cta-band p.cta-band__copy { width: auto; min-width: 0; text-align: center !important; text-align-last: center !important; } }
 
@@ -2965,7 +2964,7 @@ html body main .info-card::before { width: 48px !important; height: 48px !import
 .timeline__dot { width: 62px !important; height: 62px !important; font-size: 19px !important; }
 
 /* card text justified (last line stays centred to match the centred cards) */
-html body main .svc-card p, html body main .info-card p, html body main .timeline__step p { text-align: justify !important; text-align-last: center !important; hyphens: none; }
+html body main .svc-card p, html body main .info-card p, html body main .timeline__step p { text-align: center !important; text-align-last: center !important; hyphens: none; }
 
 /* hero text pops: darker centred scrim, soft text shadow, slightly larger lead */
 .page-banner::before {
@@ -3003,17 +3002,17 @@ html body main .info-card--icon p { text-align: center !important; text-align-la
    smaller icon tiles and bigger number bubbles on the icon cards. */
 @media (max-width: 768px) {
     html body main .fit-simple__intro { max-width: none; padding: 0 6px; }
-    html body main .fit-simple__intro p { text-align: justify !important; text-align-last: center !important; text-wrap: pretty; margin: 0 0 14px !important; }
-    html body main .timeline__step p { text-align: justify !important; text-align-last: left !important; text-wrap: pretty; }
+    html body main .fit-simple__intro p { text-align: center !important; text-align-last: center !important; text-wrap: pretty; margin: 0 0 14px !important; }
+    html body main .timeline__step p { text-align: left !important; text-align-last: left !important; text-wrap: pretty; }
     html body main .info-card--icon .card-icon { width: 48px !important; height: 48px !important; max-width: 48px !important; margin: 0 auto 12px !important; }
     html body main .info-card--icon::before { display: flex !important; width: 60px !important; height: 60px !important; font-size: 19px !important; margin: 0 auto 14px !important; }
-    html body main .info-card--icon p { text-align: justify !important; text-align-last: center !important; text-wrap: pretty; }
+    html body main .info-card--icon p { text-align: center !important; text-align-last: center !important; text-wrap: pretty; }
 }
 
 /* 46. Icon cards, all screen sizes: clearly smaller icon tile, clearly bigger number circle, justified copy */
 html body main .info-card--icon .card-icon { width: 40px !important; height: 40px !important; max-width: 40px !important; margin: 0 auto 12px !important; }
 html body main .info-card--icon::before { display: flex !important; width: 68px !important; height: 68px !important; font-size: 21px !important; margin: 0 auto 14px !important; }
-html body main .info-card--icon p { text-align: justify !important; text-align-last: center !important; text-wrap: pretty; }
+html body main .info-card--icon p { text-align: center !important; text-align-last: center !important; text-wrap: pretty; }
 
 /* 47. Icon cards: remove the odd gap under the icon, two-line titles everywhere, wider text column so justified lines don't gap */
 html body main .info-card--icon { padding-left: 20px !important; padding-right: 20px !important; }
@@ -3023,7 +3022,7 @@ html body main .info-card--icon h3 { margin: 0 0 12px !important; font-size: cla
 @media (min-width: 901px) {
     html body main .info-card--icon h3 { min-height: calc(2 * 1.25em) !important; }
 }
-html body main .info-card--icon p { text-align: justify !important; text-align-last: center !important; text-wrap: pretty; font-size: 15px !important; }
+html body main .info-card--icon p { text-align: center !important; text-align-last: center !important; text-wrap: pretty; font-size: 15px !important; }
 html body main .info-card--icon .card-icon { margin-bottom: 16px !important; }
 html body main .info-card--icon h3 { margin-bottom: 16px !important; }
 
@@ -3036,7 +3035,7 @@ html body main .luxury-features-section .luxury-card:not(:hover),
 html body main .info-card--icon:not(:hover) { transform: none !important; }
 html body main .luxury-features-section .luxury-card-body { padding: 30px 26px 32px !important; }
 html body main .luxury-features-section .luxury-card-body h3 { min-height: 1.3em; }
-html body main .luxury-features-section .luxury-card-body p { max-width: none !important; width: 100%; text-align: justify !important; text-align-last: center !important; text-wrap: pretty; }
+html body main .luxury-features-section .luxury-card-body p { max-width: none !important; width: 100%; text-align: center !important; text-align-last: center !important; text-wrap: pretty; }
 html body main .luxury-features-section .luxury-read-more { margin-top: auto !important; align-self: center; }
 
 /* icon cards: less dead space above the number circle, tighter justified column */
@@ -3049,7 +3048,7 @@ html body main .info-card--icon p { font-size: 14.5px !important; line-height: 1
     html body main .timeline__step { padding-left: 14px !important; padding-right: 14px !important; }
     html body main .timeline__step h3 { min-height: calc(2 * 1.25em); display: flex; align-items: center; justify-content: center; line-height: 1.25; margin-bottom: 14px !important; }
 }
-html body main .timeline__step p { text-align: justify !important; text-align-last: center !important; text-wrap: pretty; font-size: 14.5px !important; }
+html body main .timeline__step p { text-align: center !important; text-align-last: center !important; text-wrap: pretty; font-size: 14.5px !important; }
 
 /* 49. Icon cards, final: widest possible text column so justified lines stay evenly spaced */
 @media (min-width: 1101px) {
@@ -3058,7 +3057,7 @@ html body main .timeline__step p { text-align: justify !important; text-align-la
 }
 html body main .info-card--icon p {
     font-size: 14px !important; line-height: 1.7 !important; letter-spacing: 0 !important;
-    text-align: justify !important; text-justify: inter-word; text-align-last: left !important;
+    text-align: left !important; text-align-last: left !important;
     text-wrap: pretty; hyphens: none !important; word-break: normal; overflow-wrap: normal;
 }
 
@@ -3119,7 +3118,7 @@ html body main #services, html body main #who-we-work-with, html body main #proo
     html body main .svc-panel__icon { width: 52px !important; height: 52px !important; margin-bottom: 10px !important; }
     html body main .svc-panel h3 { font-size: 22px !important; margin-bottom: 10px !important; }
 
-    /* never hyphenate: words stay whole. Justification is applied by static/stratos-justify.js only where it looks clean */
+    /* never hyphenate: words stay whole */
     html body main p, html body .stratos-footer__brand p { hyphens: manual !important; -webkit-hyphens: manual !important; }
     html body main .faq-list summary { text-align: left; }
 
@@ -3135,21 +3134,11 @@ html body main #services, html body main #who-we-work-with, html body main #proo
     html body .btn-banner, html body .btn-outline { min-height: 44px; }
 }
 @media (max-width: 768px) {
-    /* client rows: slimmer number column so the justified text has more room */
+    /* client rows: slimmer number column so the text has more room */
     html body main .client-row { grid-template-columns: 30px minmax(0, 1fr) !important; gap: 12px !important; }
     html body main .client-row__num { font-size: 24px !important; }
     html body main .client-row:hover { padding-left: 0 !important; }
 }
-
-/* =====================================================================
-   52. NORMAL WORD SPACING: static/stratos-justify.js measures every paragraph and only justifies it when the gaps between
-       words would stay natural. Paragraphs that would show "word    word" gaps fall back to left / centred text.
-   ===================================================================== */
-html body main p.sj-j.sj-j.sj-j.sj-j.sj-j, html body .stratos-footer__brand p.sj-j.sj-j.sj-j.sj-j.sj-j { text-align: justify !important; text-align-last: left !important; hyphens: manual !important; }
-html body main p.sj-jc.sj-jc.sj-jc.sj-jc.sj-jc, html body .stratos-footer__brand p.sj-jc.sj-jc.sj-jc.sj-jc.sj-jc { text-align: justify !important; text-align-last: center !important; hyphens: manual !important; }
-html body main p.sj-l.sj-l.sj-l.sj-l.sj-l { text-align: left !important; text-align-last: left !important; hyphens: manual !important; }
-html body main p.sj-c.sj-c.sj-c.sj-c.sj-c, html body .stratos-footer__brand p.sj-c.sj-c.sj-c.sj-c.sj-c { text-align: center !important; text-align-last: center !important; hyphens: manual !important; }
-html body main p.sj-m.sj-m.sj-m.sj-m.sj-m, html body .stratos-footer__brand p.sj-m.sj-m.sj-m.sj-m.sj-m { text-align: left !important; text-align-last: left !important; hyphens: manual !important; }
 
 /* Footer link columns on phones: links sit directly under their heading, left-aligned together */
 @media (max-width: 768px) {
@@ -3364,19 +3353,9 @@ html body main .svc-panel h3 { text-wrap: balance; }
     html body main .svc-panel__text { justify-content: flex-start; }
 }
 
-/* Phones and small tablets (18 Nov, Khayanda): full-width section copy is justified, but text inside narrow cards stays
-   left-aligned. Card columns are only ~30 characters wide on a phone and, with no hyphenation, justifying them stretches the
-   word gaps (Leah, 10 Nov). Last lines stay left; centred blocks stay centred. */
+/* Phones and small tablets: text inside cards is left-aligned */
 @media (max-width: 768px) {
-    html body main p.sj-j.sj-j.sj-j.sj-j.sj-j.sj-j,
-    html body .stratos-footer__brand p.sj-j.sj-j.sj-j.sj-j.sj-j.sj-j { text-align: justify !important; text-align-last: left !important; }
-    html body main p.sj-jc.sj-jc.sj-jc.sj-jc.sj-jc.sj-jc,
-    html body .stratos-footer__brand p.sj-jc.sj-jc.sj-jc.sj-jc.sj-jc.sj-jc { text-align: justify !important; text-align-last: center !important; }
-    html body main .legal-content-container p, html body main .legal-section-wrapper :is(li, p) { text-align: justify !important; text-align-last: left !important; }
-    /* narrow card text: left-aligned (more specific than the sj-* classes the script adds) */
-    html body main :is(.svc-panel, .luxury-card, .info-card, .svc-card, .value-card, .card, .timeline__step, .client-row, .why-row, .fit-simple__panel, .faq-list, .band--navy .info-card) :is(p, li), html body main :is(.svc-panel, .luxury-card, .info-card, .svc-card, .value-card, .card, .timeline__step, .client-row, .why-row, .fit-simple__panel, .faq-list, .band--navy .info-card) p.sj-j.sj-j.sj-j.sj-j.sj-j.sj-j.sj-j, html body main :is(.svc-panel, .luxury-card, .info-card, .svc-card, .value-card, .card, .timeline__step, .client-row, .why-row, .fit-simple__panel, .faq-list, .band--navy .info-card) p.sj-jc.sj-jc.sj-jc.sj-jc.sj-jc.sj-jc.sj-jc { text-align: left !important; text-align-last: left !important; }
-    html body main :is(.card, .luxury-card, .info-card, .svc-card, .value-card) p.sj-jc.sj-jc.sj-jc.sj-jc.sj-jc.sj-jc.sj-jc { text-align-last: left !important; }
-    html body main :is(ul.checklist, .faq-answer ul, .faq-answer ol) > li { text-align: left !important; text-align-last: left !important; }
+    html body main :is(.svc-panel, .luxury-card, .info-card, .svc-card, .value-card, .card, .timeline__step, .client-row, .why-row, .fit-simple__panel, .faq-list, .band--navy .info-card) :is(p, li) { text-align: left !important; text-align-last: left !important; }
 }
 
 /* Service panel button (Leah, 10 Nov: "move this button to the centre"). When the panel stacks
@@ -3390,7 +3369,7 @@ html body main .svc-panel h3 { text-wrap: balance; }
 
 /* =====================================================================
    POLISH PASS (16 Nov review) - consistency fixes from a full desktop +
-   mobile walk-through. Does not touch the justify/stratos-justify.js system.
+   mobile walk-through.
    ===================================================================== */
 
 /* Section eyebrows: a few were un-spaced and grey; all light-background
@@ -3412,21 +3391,8 @@ html body main .svc-card .svc-card__includes {
 }
 
 
-/* =====================================================================
-   JUSTIFIED BODY TEXT, DESKTOP + MOBILE (18 Nov, Khayanda)
-   Card and section copy is text-align: justify on desktop; on phones only full-width section copy is justified and
-   narrow card text stays left-aligned (see the "Phones and small tablets" block above). static/stratos-justify.js no longer
-   falls back to left-aligned for body paragraphs; this adds the list items it does not touch (checklists,
-   FAQ answer lists, legal lists) and nicer line breaking. Centred lead-ins, hero text and the italic
-   .callout pull-quotes stay centred on purpose.
-   ===================================================================== */
-@media (min-width: 769px) {
-    html body main :is(ul.checklist, .faq-answer ul, .faq-answer ol) > li { text-align: justify !important; text-align-last: left !important; text-justify: inter-word; }
-}
-html body main :is(.legal-content-container ul, .legal-content-container ol, .legal-section-wrapper ul, .legal-section-wrapper ol) > li {
-    text-align: justify !important; text-align-last: left !important; text-justify: inter-word;
-}
-html body main p.sj-j.sj-j.sj-j.sj-j.sj-j, html body main p.sj-jc.sj-jc.sj-jc.sj-jc.sj-jc { text-justify: inter-word; text-wrap: pretty; overflow-wrap: break-word; }
+/* Lists: left-aligned everywhere, no justified text on the site (Calista, 23 Dec) */
+html body main :is(ul.checklist, .faq-answer ul, .faq-answer ol, .legal-content-container ul, .legal-content-container ol, .legal-section-wrapper ul, .legal-section-wrapper ol) > li { text-align: left !important; text-align-last: left !important; }
 
 
 /* =====================================================================
@@ -3434,7 +3400,6 @@ html body main p.sj-j.sj-j.sj-j.sj-j.sj-j, html body main p.sj-jc.sj-jc.sj-jc.sj
    1. Banner buttons: style.css gave .btn-banner a 1px white text-shadow. On hover the label turns
       white, so the shadow showed as a second, slightly offset copy of every word (fuzzy text).
    2. Home "Complete UAE Establishment" steps: paragraphs centred to match the number and heading.
-      (The :not(#_) trick out-ranks the stratos-justify.js .sj-* class chains.)
    3. Footer: all-caps links, wider brand text, columns pulled left and aligned with the top of the
       brand paragraph (logo height = width x 560/418, + 20px gap - 8px pull-up).
    ===================================================================== */
@@ -3994,3 +3959,17 @@ html body main .split--onboarding .split__lead:not(#_) { margin: 0 0 24px !impor
 html body main .hero-privacy:not(#_) { background-image: linear-gradient(rgba(7,14,40,.6), rgba(7,14,40,.6)), url('/images/amir-hanna-KjWMGF0PYuE-unsplash%20(1).jpg'); background-position: center 32%; }
 html body main .hero-terms:not(#_) { background-image: linear-gradient(rgba(7,14,40,.6), rgba(7,14,40,.6)), url('/images/photo-1659493560381-0c74ace5ddd5.jpg'); background-position: center 60%; }
 html body main .hero-cookie:not(#_) { background-image: linear-gradient(rgba(7,14,40,.6), rgba(7,14,40,.6)), url('/images/p1.jfif'); background-position: center 30%; }
+
+/* ---- Even spacing above and below (Calista, 23 Dec) ---- */
+html body.is-main-page main .statement-strip > p:last-child:not(#_) { margin-bottom: 0 !important; }
+html body main .legal-section-wrapper:not(#_) { padding-bottom: 80px !important; }
+html body main .legal-section-wrapper:not(#_) > :last-child, html body main .legal-section-wrapper:not(#_) > :last-child > :last-child { margin-bottom: 0 !important; }
+
+/* ---- Body copy is left-aligned, with its heading, instead of justified (Calista, 23 Dec) ---- */
+html body main .split__text p:not(#_),
+html body.is-main-page main .statement-strip > :is(p, h2):not(#_),
+html body main .svc-card > p:not(#_) { text-align: left !important; text-align-last: left !important; }
+html body.is-main-page main .statement-strip > h2:not(#_)::after { margin-left: 0 !important; }
+
+/* ---- Smaller headings on light sections: dark blue, like the section headings ---- */
+html body.is-main-page main h3:not(:is(.band--navy, .dark-band, .svc-panel, .fit-simple__panel, .cta-band, .clarity-banner, .reach, .proof-strip-section) h3):not(#_) { color: var(--heading) !important; }
