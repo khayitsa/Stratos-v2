@@ -3945,7 +3945,7 @@ html body main .page-banner--light .btn-banner:not(.btn-banner-transparent):hove
 html body main .page-banner--light .btn-banner-transparent:not(#_) { border-color: var(--ink) !important; color: var(--ink) !important; }
 html body main .page-banner--light .btn-banner-transparent:hover:not(#_) { background: var(--ink) !important; color: #fff !important; }
 /* scroll hint sits on the pale left side, where it can be read */
-html body main .page-banner--light .scroll-cue:not(#_) { left: calc(var(--edge) + 34px); color: var(--ink); }
+html body main .page-banner--light .scroll-cue:not(#_) { left: calc(var(--edge) + 34px); color: var(--ink) !important; }
 @media (min-width: 1025px) and (max-height: 760px) {
     html body main .page-banner--light:not(#_) { padding-top: 24px !important; padding-bottom: 24px !important; }
     html body main .page-banner--light .banner-actions:not(#_) { margin-top: 24px; }
@@ -3965,10 +3965,12 @@ html body main .page-banner--light .scroll-cue:not(#_) { left: calc(var(--edge) 
 @media (max-width: 768px) {
     /* Our Services: slide the photo along so the open sky is behind the text */
     html body main .page-banner--light:not(.page-banner--home):not(#_) { align-items: flex-start !important; min-height: 540px !important; padding-top: 52px !important; }
-    html body main .page-banner--light:not(.page-banner--home) .page-banner__bg:not(#_) { background-position: 14% 60% !important; }
+    html body main .page-banner--light:not(.page-banner--home) .page-banner__bg:not(#_) { background-position: 57% 100% !important; }
     html body main .page-banner--light:not(.page-banner--home):not(#_)::before { background: rgba(255,255,255,.35) !important; }
     html body main .page-banner--light:not(.page-banner--home) .banner-actions:not(#_) { flex-direction: column !important; align-items: flex-start !important; }
 }
+
+@media (max-width: 480px) { html body main .page-banner--light:not(.page-banner--home) .page-banner__bg:not(#_) { background-position: 47% 100% !important; } }
 
 /* ---- FAQs banner: heading sits on the still water under the skyline ---- */
 html body main .page-banner--low:not(#_)::before { background: linear-gradient(180deg, rgba(7,14,40,0) 30%, rgba(7,14,40,.45) 62%, rgba(7,14,40,.6) 100%) !important; }
