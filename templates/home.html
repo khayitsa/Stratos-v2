@@ -72,6 +72,29 @@
     </div>
 </section>
 
+<!-- 2.5 ABOUT US  (moved up from below How We Work, 23 Dec review: text LEFT, photo RIGHT fading into the background,
+     so it mirrors the section after it) -->
+<section class="about-band" id="about">
+    <div class="about-band__intro">
+        <div class="about-band__text">
+            <p class="eyebrow">ABOUT US</p>
+            <h2>We Start with the Operating Model.</h2>
+            <p>A UAE company should be designed around what the business needs to do. That means understanding what it will sell, where it will trade, who will own it, how money will move, which people need to reside in the UAE and how the company fits within any wider group. Only then does it make sense to compare mainland and free-zone routes. Our role is to turn those commercial facts into a practical establishment plan. For structuring engagements, this includes a written comparison of the appropriate routes and a reasoned recommendation before implementation begins.</p>
+        </div>
+        <div class="about-band__photo" style="background-image: url('{{ url_for('image_asset', filename='kate-trysh-70vza4NysS8-unsplash.jpg') }}');" role="img" aria-label="Dubai Marina towers"></div>
+    </div>
+    <div class="vision-goals">
+        <div class="vg-block">
+            <h3>The Relationship Model</h3>
+            <p>Every engagement is led by a Relationship Manager who remains responsible for communication, coordination and progress. Senior advisers review the structural recommendation and other material decisions. Bookkeeping, immigration, corporate administration and external specialist work are brought into the engagement when required. You do not have to manage a collection of disconnected providers or repeatedly explain the business to different people.</p>
+        </div>
+        <div class="vg-block">
+            <h3>Professional Boundaries</h3>
+            <p>Stratos directly provides commercial assessment, formation coordination, bookkeeping and management reporting, banking-preparation, residence support and corporate administration. Tax advice, legal advice and other regulated services are delivered by appropriately licensed independent professionals. We coordinate the relationship and documentation as part of the wider engagement.</p>
+        </div>
+    </div>
+</section>
+
 <!-- 3. STRUCTURE BEFORE FORMATION  (photo LEFT, text RIGHT; black-and-white photo) -->
 <section class="band band--white">
     <div class="split">
@@ -273,7 +296,7 @@
 </section>
 
 <!-- 10. HOW WE WORK  (navy band with dark cards - replaces the grey band with four white boxes) -->
-<section class="band band--navy band--photo" id="how-it-works" style="--bg: url('{{ url_for('image_asset', filename='dubai-1351569_1920.jpg') }}');">
+<section class="band band--navy band--photo" id="how-it-works" style="--bg: url('{{ url_for('image_asset', filename='claudio-poggio-0xC7iBAgtr8-unsplash.jpg') }}');">
     <div class="band__inner">
         <div class="band__head">
             <p class="eyebrow">HOW WE WORK</p>
@@ -299,27 +322,7 @@
             </article>
         </div>
         <div class="actions actions--mt">
-            <a href="#about" class="btn-banner">About Us</a>
-        </div>
-    </div>
-</section>
-
-<!-- 10.5 ABOUT STRATOS  (moved in from the standalone About page, 28 Sep review: mission, relationship
-     model and values - the content that was genuinely additional, not already covered above) -->
-<section class="mission-split-section" id="about">
-    <div class="mission-statement">
-        <p class="eyebrow">ABOUT US</p>
-        <h2>We Start with the Operating Model.</h2>
-        <p style="color: var(--navy-light); margin-top: 16px;">A UAE company should be designed around what the business needs to do. That means understanding what it will sell, where it will trade, who will own it, how money will move, which people need to reside in the UAE and how the company fits within any wider group. Only then does it make sense to compare mainland and free-zone routes. Our role is to turn those commercial facts into a practical establishment plan. For structuring engagements, this includes a written comparison of the appropriate routes and a reasoned recommendation before implementation begins.</p>
-    </div>
-    <div class="vision-goals">
-        <div class="vg-block">
-            <h3>The Relationship Model</h3>
-            <p>Every engagement is led by a Relationship Manager who remains responsible for communication, coordination and progress. Senior advisers review the structural recommendation and other material decisions. Bookkeeping, immigration, corporate administration and external specialist work are brought into the engagement when required. You do not have to manage a collection of disconnected providers or repeatedly explain the business to different people.</p>
-        </div>
-        <div class="vg-block">
-            <h3>Professional Boundaries</h3>
-            <p>Stratos directly provides commercial assessment, formation coordination, bookkeeping and management reporting, banking-preparation, residence support and corporate administration. Tax advice, legal advice and other regulated services are delivered by appropriately licensed independent professionals. We coordinate the relationship and documentation as part of the wider engagement.</p>
+            <a href="#what-you-receive" class="btn-banner">How We Deliver</a>
         </div>
     </div>
 </section>
@@ -490,7 +493,7 @@
 </section>
 
 <!-- 15. CLOSING CTA -->
-{{ cta_band('b3.jfif', 'START A CONVERSATION', 'Tell Us What the Business Needs to Accomplish in the UAE.', 'Our short enquiry form asks for your name, how you would like us to contact you and a brief description of your requirements. We will review the information and, where we believe Stratos can add value, invite you to a consultation. No documents are required at this stage.') }}
+{{ cta_band('p1.jfif', 'START A CONVERSATION', 'Tell Us What the Business Needs to Accomplish in the UAE.', 'Our short enquiry form asks for your name, how you would like us to contact you and a brief description of your requirements. We will review the information and, where we believe Stratos can add value, invite you to a consultation. No documents are required at this stage.') }}
 
 </div>
 {% endblock %}

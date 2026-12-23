@@ -3797,3 +3797,145 @@ html body .whatsapp-float:is(:hover, :focus-visible, .wa-hint)::after { opacity:
 @keyframes heroRise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
 @keyframes ctaSweep { 0% { left: -60%; opacity: 1; } 100% { left: 120%; opacity: 1; } }
 @keyframes waRing { 0% { transform: scale(1); opacity: .7; } 70%, 100% { transform: scale(1.6); opacity: 0; } }
+
+
+/* =====================================================================
+   23 DEC - WEBSITE REVIEW (Calista + Khaya)
+   body.is-main-page = every page except the individual service pages. Their layout is on hold until Greg confirms
+   the structure, so layout changes below are scoped to .is-main-page; header, footer and image rules are sitewide.
+   ===================================================================== */
+:root { --heading: #15265a; --footer-logo-w: 50px; }
+
+/* ---- Header: logo about 30% smaller; current page shown by weight only, no underline ---- */
+@media (min-width: 1025px) { html body header img.brand-logo:not(#_) { height: 27px !important; } }
+@media (max-width: 1024px) { html body header img.brand-logo:not(#_) { height: 24px !important; width: auto !important; } }
+html body header #primaryNav > ul > li > a.active:not(#_)::after { display: none !important; }
+
+/* ---- Services dropdown: every name fits on one line, and the current page is white rather than bold, so rows never change height ---- */
+@media (min-width: 1025px) {
+    html body header #primaryNav .svc-menu:not(#_) { max-width: none; }
+    html body header #primaryNav .svc-menu a:not(#_) { white-space: nowrap; }
+}
+html body header #primaryNav .svc-menu a[aria-current="page"]:not(#_) { font-weight: 400 !important; opacity: 1 !important; }
+
+/* ---- One arrow style everywhere (same chevron as the scroll cue and the services list) ---- */
+html body svg.arrow { flex: 0 0 auto; width: 16px; height: 16px; vertical-align: -3px; }
+html body .backmenu__list svg.arrow { margin-left: -4px; }
+html body .svc-pager__label { display: inline-flex; align-items: center; gap: 6px; }
+
+/* ---- Images: square corners. Boxes and buttons keep their rounding ---- */
+html body main :is(.split__photo, .client-feature__photo, .svc-panel__photo, .section-photo, .cta-band__photo, .about-band__photo):not(#_) { border-radius: 0 !important; }
+@media (min-width: 961px) { html body main .svc-panel:not(#_) { border-top-right-radius: 0; border-bottom-right-radius: 0; } }
+@media (max-width: 960px) { html body main .svc-panel:not(#_) { border-top-left-radius: 0; border-top-right-radius: 0; } }
+
+/* ---- Section headings on light backgrounds: dark blue instead of near-black ---- */
+html body main :is(.band--white, .band--tint, .about-band, .values-bento-section, .contact-hero, .contact-primary-split, .legal-content-container) :is(h1, h2):not(#_),
+html body main .legal-content-container h3:not(#_) { color: var(--heading) !important; }
+
+/* ---- In-page links stop exactly where the section starts ---- */
+html body.is-main-page :is(#proof, #about, #who-we-work-with, #services, #how-it-works, #what-you-receive):not(#_) { scroll-margin-top: calc(var(--hdr-h) + var(--jump-h) - 1px) !important; }
+
+/* ---- Text runs the full width between the logo edge and the header button ---- */
+@media (min-width: 900px) {
+    html body.is-main-page main :is(.band__head, .fit-simple__intro) > p:not(.eyebrow):not(.eyebrow-light):not(#_),
+    html body.is-main-page main .band__inner > p.faq-intro:not(#_),
+    html body.is-main-page main .statement-strip > p:not(#_),
+    html body.is-main-page main .faq-list .faq-answer p:not(#_),
+    html body.is-main-page main .page-banner--home :is(.page-banner__inner, .banner-lead):not(#_),
+    html body.is-main-page main .contact-hero .contact-hero__lead:not(#_) { max-width: none !important; }
+}
+@media (min-width: 900px) { html body main .page-banner--home .banner-lead:not(#_) { font-size: 16px !important; } }
+html body main .page-banner--home .banner-lead:not(#_) { text-align: center !important; text-align-last: center !important; text-wrap: balance; }
+html body.is-main-page main .split__text .callout:not(#_) { padding-left: 0 !important; padding-right: 0 !important; }
+
+/* ---- Home: About Us (text left, photo right fading into the band) ---- */
+html body main section.about-band {
+    max-width: none !important; margin: 0 !important; box-sizing: border-box; position: relative;
+    padding: var(--sp) var(--edge) !important;
+    background: linear-gradient(180deg, var(--tint-a) 0%, var(--tint-b) 100%);
+}
+html body main .about-band__intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+html body main .about-band__text h2:not(#_) { margin: 0 0 18px !important; text-align: left !important; }
+html body main .about-band p.eyebrow:not(#_) { color: #46608f !important; text-align: left !important; }
+html body main .about-band p:not(.eyebrow):not(#_) { margin: 0 !important; font-size: var(--fs-body) !important; line-height: 1.75 !important; color: var(--ink-soft) !important; }
+/* the photo runs off the right-hand edge of the page */
+html body main .about-band__photo {
+    align-self: stretch; min-height: 440px; margin: calc(-1 * var(--sp)) calc(-1 * var(--edge)) 0 0;
+    background-size: cover; background-position: center 30%;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 45%), linear-gradient(180deg, #000 70%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 45%), linear-gradient(180deg, #000 70%, transparent 100%);
+    -webkit-mask-composite: source-in; mask-composite: intersect;
+}
+html body main .about-band .vision-goals { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; margin-top: 44px; }
+html body main .about-band .vg-block:not(#_) { margin: 0 !important; }
+html body main .about-band .vg-block h3:not(#_) { margin: 0 0 12px !important; }
+@media (max-width: 900px) {
+    html body main .about-band__intro, html body main .about-band .vision-goals { grid-template-columns: 1fr; gap: 32px; }
+    html body main .about-band .vision-goals { margin-top: 32px; }
+    html body main .about-band__photo {
+        order: -1; min-height: 260px; margin: calc(-1 * var(--sp)) calc(-1 * var(--edge)) 0;
+        -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent 100%); mask-image: linear-gradient(180deg, #000 60%, transparent 100%);
+    }
+}
+
+/* ---- Stages (Complete UAE Establishment, FAQ timeline): the whole section is left-aligned, no justified text ---- */
+html body.is-main-page main .band__inner:has(> .timeline) > .band__head :is(p, h2):not(#_) { text-align: left !important; text-align-last: left !important; margin-left: 0 !important; margin-right: 0 !important; padding-left: 0 !important; }
+html body.is-main-page main .band__inner:has(> .timeline) > .band__head h2:not(#_)::after { margin-left: 0 !important; }
+html body.is-main-page main .band__inner:has(> .timeline) > .actions:not(#_) { justify-content: flex-start !important; text-align: left !important; }
+html body.is-main-page main .timeline__step :is(h3, p, .milestone-badge):not(#_) { text-align: left !important; text-align-last: left !important; justify-content: flex-start !important; }
+@media (min-width: 901px) {
+    html body.is-main-page main .timeline:not(#_)::before { left: 28px !important; right: calc(100% / var(--steps, 4) - 28px) !important; }
+    html body.is-main-page main .timeline__step:not(#_) { text-align: left !important; padding: 0 28px 0 0 !important; }
+    html body.is-main-page main .timeline__dot:not(#_) { margin-left: 0 !important; margin-right: 0 !important; }
+    html body.is-main-page main .timeline__step h3:not(#_) { min-height: 2.6em !important; display: flex !important; align-items: flex-start !important; }
+}
+
+/* ---- Home: Recommendation band - same gap above and below the text ---- */
+@media (min-width: 901px) {
+    html body main .dark-band.image-band:not(#_) { align-items: center !important; padding-top: 104px !important; padding-bottom: 104px !important; }
+    html body main .dark-band.image-band .banner-text-content:not(#_) { margin-top: 0 !important; margin-bottom: 0 !important; padding: 0 !important; }
+    html body main .dark-band.image-band .banner-text-content > :first-child:not(#_) { margin-top: 0 !important; }
+    html body main .dark-band.image-band .banner-text-content > :last-child:not(#_) { margin-bottom: 0 !important; }
+}
+
+/* the photo already stacks above the text up to 900px, so the text uses the full width there too */
+@media (min-width: 769px) and (max-width: 900px) {
+    html body main .dark-band.image-band:not(#_) { padding-left: var(--edge) !important; }
+}
+
+/* ---- Home: "Stratos may be a good fit if" box in dark blue with white text ---- */
+html body main .fit-simple__panel:not(#_) { background: linear-gradient(160deg, var(--blue-mid) 0%, var(--blue-deep) 100%); border-color: transparent; }
+html body main .fit-simple__panel :is(h3, li):not(#_) { color: #fff !important; }
+html body main .fit-simple__panel .checklist li:not(#_) { border-bottom-color: rgba(255,255,255,.18); }
+html body main .fit-simple__panel .checklist li:last-child:not(#_) { border-bottom: 0; }
+html body main .fit-simple__panel .checklist li:not(#_)::before {
+    background-color: #fff !important;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2315265a' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") !important;
+}
+
+/* ---- Services page: paragraphs in a row of cards start on the same line (titles always take two lines) ---- */
+@media (min-width: 769px) { html body main .svc-card h3:not(#_) { min-height: 2.6em; display: flex; align-items: center; justify-content: center; } }
+
+/* ---- FAQs: photo behind the onboarding section, still, fading out at the top and bottom ---- */
+html body main .band--backdrop { position: relative; isolation: isolate; }
+html body main .band--backdrop::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background: var(--img) var(--pos, center) / cover no-repeat; filter: grayscale(1); opacity: .18;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 35%, #000 65%, transparent 100%);
+    mask-image: linear-gradient(180deg, transparent 0%, #000 35%, #000 65%, transparent 100%);
+}
+
+/* ---- Contact page: form box has the same space at the bottom as at the top ---- */
+html body main .contact-form-grid:not(#_) { margin-bottom: 0 !important; }
+
+/* ---- Footer ---- */
+html body .stratos-footer__col h4:not(#_) { letter-spacing: 0 !important; font-weight: 500 !important; }
+html body .stratos-footer__brand .footer-offices:not(#_) { font-size: 12px !important; letter-spacing: .1em !important; }
+html body .stratos-footer__col a[aria-current="page"] { color: #fff; }
+@media (min-width: 1025px) {
+    /* text box reaches the middle of the page; the link columns start under "Our Services" and "How We Deliver" in the section bar */
+    html body .stratos-footer__shell:not(#_) { grid-template-columns: calc(var(--content) * .5) calc(var(--content) * .25 - 9px) auto !important; column-gap: 0 !important; }
+    html body .stratos-footer__brand p:not(#_) { max-width: none !important; }
+    html body .stratos-footer__shell > .stratos-footer__col:not(#_) { padding-left: calc(var(--content) * .125 - 38px) !important; }
+    html body .stratos-footer__shell > .stratos-footer__col:last-child:not(#_) { padding-left: calc(var(--content) * .125 - 38px) !important; }
+}

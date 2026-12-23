@@ -11,9 +11,11 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="{{ url_for('logo') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=20261118a">
-    <link rel="stylesheet" href="{{ url_for('static', filename='stratos-refresh.css') }}?v=20261130a">
+    <link rel="stylesheet" href="{{ url_for('static', filename='stratos-refresh.css') }}?v=20261223a">
 </head>
-<body>
+{% set ep = request.endpoint or '' %}
+{% set service_eps = ['services','complete_uae_establishment','uae_company_formation','accounting_management_reporting','business_bank_account_support','residence_visa_support','corporate_administration_governance','corporate_tax_vat_coordination'] %}
+<body class="{{ 'is-service-detail' if ep in service_eps and ep != 'services' else 'is-main-page' }}">
 <!-- LOADING SCREEN -->
 <div id="loadingScreen" class="loading-screen">
     <div class="loading-container">
@@ -37,14 +39,12 @@
     </div>
 
     <!-- Navigation Row -->
-    {# Active tab: `ep` is the current Flask endpoint; the matching link gets class="active" + aria-current #}
-    {% set ep = request.endpoint or '' %}
-    {% set service_eps = ['services','complete_uae_establishment','uae_company_formation','accounting_management_reporting','business_bank_account_support','residence_visa_support','corporate_administration_governance','corporate_tax_vat_coordination'] %}
+    {# Active tab: `ep` (set at the top of the body) is the current Flask endpoint; the matching link gets class="active" + aria-current #}
     <nav aria-label="Primary navigation" id="primaryNav">
         <ul>
             <li><a href="{{ url_for('home') }}"{% if ep == 'home' %} class="active" aria-current="page"{% endif %}>Home</a></li>
             <li class="has-svc-menu">
-                <a href="{{ url_for('services') }}"{% if ep in service_eps %} class="active" aria-current="{{ 'page' if ep == 'services' else 'true' }}"{% endif %}>Services</a>
+                <a href="{{ url_for('services') }}"{% if ep in service_eps %} class="active" aria-current="{{ 'page' if ep == 'services' else 'true' }}"{% endif %}>Our Services</a>
                 <button type="button" class="svc-toggle" aria-label="Show individual services" aria-expanded="false"></button>
                 {# Hover / keyboard-focus dropdown on desktop, tap-to-expand on the mobile drawer #}
                 <div class="svc-menu">
@@ -88,20 +88,20 @@
         </div>
 
         <div class="stratos-footer__col">
-            <h4>Stratos</h4>
-            <a href="{{ url_for('home') }}#about">About Stratos</a>
-            <a href="{{ url_for('services') }}">Services</a>
+            <h4>Quick Links</h4>
+            <a href="{{ url_for('home') }}#about">About Us</a>
+            <a href="{{ url_for('services') }}"{% if ep == 'services' %} aria-current="page"{% endif %}>Our Services</a>
             <a href="{{ url_for('home') }}#who-we-work-with">Our Clients</a>
             {% if articles_public %}<a href="{{ url_for('articles') }}">Articles</a>{% endif %}
-            <a href="{{ url_for('faqs') }}">FAQs</a>
-            <a href="{{ url_for('contact') }}">Contact</a>
+            <a href="{{ url_for('faqs') }}"{% if ep == 'faqs' %} aria-current="page"{% endif %}>FAQs</a>
+            <a href="{{ url_for('contact') }}"{% if ep == 'appointments' %} aria-current="page"{% endif %}>Contact Us</a>
         </div>
 
         <div class="stratos-footer__col">
             <h4>Legal</h4>
-            <a href="{{ url_for('privacy') }}">Privacy Policy</a>
-            <a href="{{ url_for('cookie_policy') }}">Cookie Policy</a>
-            <a href="{{ url_for('terms') }}">Terms and Conditions</a>
+            <a href="{{ url_for('privacy') }}"{% if ep == 'privacy' %} aria-current="page"{% endif %}>Privacy Policy</a>
+            <a href="{{ url_for('cookie_policy') }}"{% if ep == 'cookie_policy' %} aria-current="page"{% endif %}>Cookie Policy</a>
+            <a href="{{ url_for('terms') }}"{% if ep == 'terms' %} aria-current="page"{% endif %}>Terms and Conditions</a>
         </div>
     </div>
 
