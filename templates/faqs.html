@@ -10,7 +10,7 @@
     {# FAQ banner, as marked up in the review: keep the eyebrow, big heading "FAQs" only.
        Removed: the long title, the "Clear answers..." line, both buttons and the microcopy. #}
     {{ page_banner('p2.jfif', 'FAQs',
-                   eyebrow='FREQUENTLY ASKED QUESTIONS', show_actions=False, pos='center 62%') }}
+                   eyebrow='FREQUENTLY ASKED QUESTIONS', show_actions=False, pos='center 100%', extra_class='page-banner--low') }}
 
     <!-- SECTION 1: GENERAL QUESTIONS -->
     <section class="band band--white">
@@ -86,16 +86,15 @@
     </div>
     </section>
 
-    <!-- Onboarding: the photo that used to be a separate scrolling banner is now this section's still background,
-         fading out at the top and bottom. -->
-    <section class="band band--tint band--backdrop" style="--img: url('{{ url_for('image_asset', filename='claudio-poggio-0xC7iBAgtr8-unsplash.jpg') }}'); --pos: center 45%;">
-    <div class="band__inner">
-        <div class="band__head">
+    <!-- Onboarding: black-and-white photo LEFT, heading and steps RIGHT (replaces the scrolling photo banner) -->
+    <section class="band band--white">
+    <div class="split split--onboarding">
+        <div class="split__photo split__photo--frame split__photo--bw" style="background-image: url('{{ url_for('image_asset', filename='gabriel-santos-DgLksCjEfB0-unsplash.jpg') }}'); background-position: 45% center;" role="img" aria-label="Dubai Marina from the water"></div>
+        <div class="split__text">
             <p class="eyebrow">STAGE 1 PROTOCOL</p>
             <h2>Client Onboarding &amp; Documentation</h2>
-        </div>
 
-        <p class="faq-intro">At Stratos Consulting, we begin every engagement with a structured onboarding process to ensure efficiency, compliance, and personalized service. Below is a detailed outline of what’s required and what you can expect in the first stage of your business setup journey.</p>
+        <p class="split__lead">At Stratos Consulting, we begin every engagement with a structured onboarding process to ensure efficiency, compliance, and personalized service. Below is a detailed outline of what’s required and what you can expect in the first stage of your business setup journey.</p>
 
         <div class="faq-list">
             <details>
@@ -126,11 +125,12 @@
             </details>
         </div>
         </div>
+    </div>
     </section>
 
-    <!-- SECTION 3: GOVERNMENT FEES & APPROVALS  (navy photo band + numbered cards, same treatment
+    <!-- SECTION 3: GOVERNMENT FEES & APPROVALS  (navy band + numbered cards, same treatment
          as the home page's "How We Work" section, instead of another wall of accordions) -->
-    <section class="band band--navy band--photo" style="--bg: url('{{ url_for('image_asset', filename='dubai-7237750_1920.jpg') }}');">
+    <section class="band band--navy">
         <div class="band__inner">
             <div class="band__head">
                 <p class="eyebrow">TERMS &amp; COMPLIANCE</p>

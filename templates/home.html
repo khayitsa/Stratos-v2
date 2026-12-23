@@ -30,11 +30,9 @@
 <!-- 1. HERO -------------------------------------------------------------
      Same component as every other page (.page-banner). The old rotating
      text slider is gone: both paragraphs now sit still, stacked. -->
-<section class="page-banner page-banner--home">
+<section class="page-banner page-banner--home page-banner--light">
     <div class="hero-bg-slider">
-        <div class="hero-bg-slide slide-1"></div>
-        <div class="hero-bg-slide slide-2"></div>
-        <div class="hero-bg-slide slide-3"></div>
+        <div class="hero-bg-slide hero-bg-slide--still"></div>
     </div>
     <div class="page-banner__inner">
         <p class="eyebrow-light">STRATOS CONSULTING</p>
@@ -72,33 +70,30 @@
     </div>
 </section>
 
-<!-- 2.5 ABOUT US  (moved up from below How We Work, 23 Dec review: text LEFT, photo RIGHT fading into the background,
-     so it mirrors the section after it) -->
+<!-- 2.5 ABOUT US  (black-and-white photo LEFT, heading and text RIGHT - Cali's mock-up, 23 Dec) -->
 <section class="about-band" id="about">
-    <div class="about-band__intro">
-        <div class="about-band__text">
-            <p class="eyebrow">ABOUT US</p>
-            <h2>We Start with the Operating Model.</h2>
-            <p>A UAE company should be designed around what the business needs to do. That means understanding what it will sell, where it will trade, who will own it, how money will move, which people need to reside in the UAE and how the company fits within any wider group. Only then does it make sense to compare mainland and free-zone routes. Our role is to turn those commercial facts into a practical establishment plan. For structuring engagements, this includes a written comparison of the appropriate routes and a reasoned recommendation before implementation begins.</p>
-        </div>
-        <div class="about-band__photo" style="background-image: url('{{ url_for('image_asset', filename='kate-trysh-70vza4NysS8-unsplash.jpg') }}');" role="img" aria-label="Dubai Marina towers"></div>
-    </div>
-    <div class="vision-goals">
-        <div class="vg-block">
-            <h3>The Relationship Model</h3>
-            <p>Every engagement is led by a Relationship Manager who remains responsible for communication, coordination and progress. Senior advisers review the structural recommendation and other material decisions. Bookkeeping, immigration, corporate administration and external specialist work are brought into the engagement when required. You do not have to manage a collection of disconnected providers or repeatedly explain the business to different people.</p>
-        </div>
-        <div class="vg-block">
-            <h3>Professional Boundaries</h3>
-            <p>Stratos directly provides commercial assessment, formation coordination, bookkeeping and management reporting, banking-preparation, residence support and corporate administration. Tax advice, legal advice and other regulated services are delivered by appropriately licensed independent professionals. We coordinate the relationship and documentation as part of the wider engagement.</p>
+    <div class="about-band__photo" style="background-image: url('{{ url_for('image_asset', filename='emirates-towers-hd.jpg') }}');" role="img" aria-label="Emirates Towers seen from the ground"></div>
+    <div class="about-band__text">
+        <p class="eyebrow">ABOUT US</p>
+        <h2>We Start with the Operating Model.</h2>
+        <p>A UAE company should be designed around what the business needs to do. That means understanding what it will sell, where it will trade, who will own it, how money will move, which people need to reside in the UAE and how the company fits within any wider group. Only then does it make sense to compare mainland and free-zone routes. Our role is to turn those commercial facts into a practical establishment plan. For structuring engagements, this includes a written comparison of the appropriate routes and a reasoned recommendation before implementation begins.</p>
+        <div class="vision-goals">
+            <div class="vg-block">
+                <h3>The Relationship Model</h3>
+                <p>Every engagement is led by a Relationship Manager who remains responsible for communication, coordination and progress. Senior advisers review the structural recommendation and other material decisions. Bookkeeping, immigration, corporate administration and external specialist work are brought into the engagement when required. You do not have to manage a collection of disconnected providers or repeatedly explain the business to different people.</p>
+            </div>
+            <div class="vg-block">
+                <h3>Professional Boundaries</h3>
+                <p>Stratos directly provides commercial assessment, formation coordination, bookkeeping and management reporting, banking-preparation, residence support and corporate administration. Tax advice, legal advice and other regulated services are delivered by appropriately licensed independent professionals. We coordinate the relationship and documentation as part of the wider engagement.</p>
+            </div>
         </div>
     </div>
 </section>
 
-<!-- 3. STRUCTURE BEFORE FORMATION  (photo LEFT, text RIGHT; black-and-white photo) -->
-<section class="band band--white">
-    <div class="split">
-        <div class="split__photo split__photo--bw split__photo--frame" style="background-image: url('{{ url_for('image_asset', filename='emirates-towers-hd.jpg') }}'); background-position: center 30%;" role="img" aria-label="UAE corporate structuring"></div>
+<!-- 3. STRUCTURE BEFORE FORMATION  (text LEFT, photo RIGHT) -->
+<section class="band band--tint">
+    <div class="split split--reverse">
+        <div class="split__photo split__photo--frame" style="background-image: url('{{ url_for('image_asset', filename='kate-trysh-70vza4NysS8-unsplash.jpg') }}'); background-position: center 30%;" role="img" aria-label="UAE corporate structuring"></div>
         <div class="split__text">
             <p class="eyebrow">STRUCTURE BEFORE FORMATION</p>
             <h2>Choosing the Right Structure for Your UAE Business</h2>
@@ -296,7 +291,7 @@
 </section>
 
 <!-- 10. HOW WE WORK  (navy band with dark cards - replaces the grey band with four white boxes) -->
-<section class="band band--navy band--photo" id="how-it-works" style="--bg: url('{{ url_for('image_asset', filename='claudio-poggio-0xC7iBAgtr8-unsplash.jpg') }}');">
+<section class="band band--navy" id="how-it-works">
     <div class="band__inner">
         <div class="band__head">
             <p class="eyebrow">HOW WE WORK</p>
@@ -356,26 +351,29 @@
     </div>
 </section>
 
-<!-- 11. BEFORE YOU ENQUIRE: centred intro, one light checklist panel, closing note (no dark box, no photo) -->
+<!-- 11. BEFORE YOU ENQUIRE: black-and-white photo LEFT, heading, intro and dark blue checklist box RIGHT -->
 <section class="band band--white">
-    <div class="fit-simple">
-        <div class="band__head">
-            <p class="eyebrow">BEFORE YOU ENQUIRE</p>
-            <h2>A Good Fit Matters on Both Sides.</h2>
-        </div>
-        <div class="fit-simple__intro">
-            <p>Stratos is designed for clients who want an advisory-led UAE establishment, a reasoned structural recommendation and continued accountability after incorporation.</p>
-            <p>We are particularly well suited where ownership, banking, residence, international operations or an existing group structure makes the decision more involved.</p>
-        </div>
-        <div class="fit-simple__panel">
-            <h3>Stratos may be a good fit if:</h3>
-            <ul class="checklist">
-                    <li>The UAE company must fit a wider business or ownership structure.</li>
-                    <li>You want to compare viable routes before committing to one.</li>
-                    <li>Banking, residence, bookkeeping and administration need to be considered together.</li>
-                    <li>The decision-maker can participate and provide the required information.</li>
-                    <li>Ownership, business activity and source-of-funds information can be clearly substantiated.</li>
-            </ul>
+    <div class="split split--fit">
+        <div class="split__photo split__photo--frame split__photo--bw" style="background-image: url('{{ url_for('image_asset', filename='p4.jfif') }}');" role="img" aria-label="Burj Khalifa between palm trees"></div>
+        <div class="fit-simple">
+            <div class="band__head">
+                <p class="eyebrow">BEFORE YOU ENQUIRE</p>
+                <h2>A Good Fit Matters on Both Sides.</h2>
+            </div>
+            <div class="fit-simple__intro">
+                <p>Stratos is designed for clients who want an advisory-led UAE establishment, a reasoned structural recommendation and continued accountability after incorporation.</p>
+                <p>We are particularly well suited where ownership, banking, residence, international operations or an existing group structure makes the decision more involved.</p>
+            </div>
+            <div class="fit-simple__panel">
+                <h3>Stratos may be a good fit if:</h3>
+                <ul class="checklist">
+                        <li>The UAE company must fit a wider business or ownership structure.</li>
+                        <li>You want to compare viable routes before committing to one.</li>
+                        <li>Banking, residence, bookkeeping and administration need to be considered together.</li>
+                        <li>The decision-maker can participate and provide the required information.</li>
+                        <li>Ownership, business activity and source-of-funds information can be clearly substantiated.</li>
+                </ul>
+            </div>
         </div>
     </div>
 </section>
@@ -493,7 +491,7 @@
 </section>
 
 <!-- 15. CLOSING CTA -->
-{{ cta_band('p1.jfif', 'START A CONVERSATION', 'Tell Us What the Business Needs to Accomplish in the UAE.', 'Our short enquiry form asks for your name, how you would like us to contact you and a brief description of your requirements. We will review the information and, where we believe Stratos can add value, invite you to a consultation. No documents are required at this stage.') }}
+{{ cta_band('b1.jfif', 'START A CONVERSATION', 'Tell Us What the Business Needs to Accomplish in the UAE.', 'Our short enquiry form asks for your name, how you would like us to contact you and a brief description of your requirements. We will review the information and, where we believe Stratos can add value, invite you to a consultation. No documents are required at this stage.') }}
 
 </div>
 {% endblock %}
