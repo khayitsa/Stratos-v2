@@ -30,10 +30,8 @@ COMPANY = {
     "email": "info@stratosuae.com",
     # ENQUIRY FORM DESTINATION (13 Dec meeting: Greg asked for enquiries to go to the info email).
     # The forms post to Formspree, which emails each enquiry to the address that owns the Formspree form.
-    # TO DO (needs the info@stratosuae.com inbox): create a Formspree form while signed in with, or verified
-    # for, info@stratosuae.com, then put its endpoint here or in the env var STRATOS_ENQUIRY_FORM_ACTION,
-    # e.g. https://formspree.io/f/abcdwxyz . Until then the forms still post to the placeholder below.
-    "enquiry_form_action": os.environ.get("STRATOS_ENQUIRY_FORM_ACTION", "https://formspree.io/f/YOUR_FORMSPREE_ID"),
+    # Form: "Stratos Website Enquiries". The env var STRATOS_ENQUIRY_FORM_ACTION overrides this address.
+    "enquiry_form_action": os.environ.get("STRATOS_ENQUIRY_FORM_ACTION", "https://formspree.io/f/xkjbpyoe"),
     # Office address: confirmed 12 Oct (Meydan Grandstand).
     "address_lines": ["Meydan Grandstand, 6th floor", "Meydan Road, Nad Al Sheba", "Dubai, U.A.E."],
     "legal_name": os.environ.get("STRATOS_LEGAL_NAME", ""),
